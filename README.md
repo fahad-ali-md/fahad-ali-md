@@ -1,19 +1,15 @@
 <div align="center">
 
-# Fahad Ali
+<a href="https://fahad-ali-md.github.io"><img src="banner.svg" alt="Fahad Ali, creative developer" width="100%"/></a>
 
 **Software engineer** · web platforms · backend services · AI automation
 
-<br/>
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7D4BC3?style=for-the-badge&logo=githubpages&logoColor=white)](https://fahad-ali-md.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/md-fahad-ali-dev/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fahad288ali@gmail.com)
+[![CV](https://img.shields.io/badge/Download_CV-222222?style=for-the-badge&logo=readdotcv&logoColor=white)](https://fahad-ali-md.github.io/fahad-cv.pdf)
 
 </div>
-
-<br/>
 
 ## About
 
@@ -29,6 +25,32 @@ I build and ship production software: Go microservices behind Next.js front ends
 | **Frontend** | Typed, component-based web apps | Next.js, TypeScript, React |
 | **AI and automation** | Agent workflows, browser automation, video-generation pipelines | Python, Node.js, CLI tooling |
 | **Infrastructure** | Containers, delivery, and observability | Docker, Kubernetes, CI/CD, OpenTelemetry, Prometheus, Grafana |
+
+## Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/fahad-ali-md/weather-aware-truck-routing">Wayfinder</a></h3>
+<p>Weather-aware truck routing for clearer, more confident trip planning.</p>
+<p><a href="https://weather-routing.fahad288ali.workers.dev">Open live site</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/fahad-ali-md/fix-your-neck">Fix Your Neck</a></h3>
+<p>A webcam neck-exercise coach that runs entirely in your browser, with voice guidance and slouch warnings.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/fahad-ali-md/rtc_tracker_sdk">RTC Tracker SDK</a></h3>
+<p>A Flutter SDK for publishing and rendering real-time calls over LiveKit, with project-wide usage billing.</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/fahad-ali-md/applied-extension">Applied AI Assistant</a></h3>
+<p>A Chrome extension that reads your CV with AI, with fallback across several model providers.</p>
+</td>
+</tr>
+</table>
 
 ## Tech stack
 
